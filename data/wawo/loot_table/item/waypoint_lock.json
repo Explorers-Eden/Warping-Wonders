@@ -1,5 +1,5 @@
 {
-  "type": "minecraft:command",
+  "type": "minecraft:generic",
   "pools": [
     {
       "rolls": 1,

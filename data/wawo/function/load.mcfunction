@@ -33,4 +33,4 @@ execute as @a[tag=wawo.waypoint_hub.warmup.active] run function wawo:waypoint_hu
 function wawo:start
 
 ##set data pack version
-data modify storage eden:datapack warping_wonders.version set value "4.1"
+data modify storage eden:datapack warping_wonders.version set value "4.3"
